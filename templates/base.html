@@ -1,0 +1,52 @@
+{% load static %}
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>City Library</title>
+
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>📚 City Library</h1>
+
+<nav>
+
+<a href="{% url 'home' %}">Головна</a>
+
+<a href="{% url 'about' %}">Про бібліотеку</a>
+
+<a href="{% url 'stats' %}">Статистика</a>
+
+<a href="{% url 'contacts' %}">Контакти</a>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+{% block content %}
+{% endblock %}
+
+</div>
+
+<footer>
+
+© 2026 City Library
+
+</footer>
+
+</body>
+
+</html>
